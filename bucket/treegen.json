@@ -1,16 +1,16 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Print a clean folder tree, or turn one back into files",
   "homepage": "https://github.com/callmegautam/treegen",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/callmegautam/treegen/releases/download/v0.2.0/treegen_windows_amd64.zip",
-      "hash": "1525b236be472bae72c034f9ff3ebdfa8f8d8463382573d1bed5182f65e3a875"
+      "url": "https://github.com/callmegautam/treegen/releases/download/v0.2.1/treegen_windows_amd64.zip",
+      "hash": "a5d7af5ef08e1ffe8f395ac437737b9581b7d5f4c303f6f96d66cff397bd2dd4"
     },
     "arm64": {
-      "url": "https://github.com/callmegautam/treegen/releases/download/v0.2.0/treegen_windows_arm64.zip",
-      "hash": "1d174ba2c60574cc91cfc14f9b482237bfc350f9b6e1aad4545e167a07fa6685"
+      "url": "https://github.com/callmegautam/treegen/releases/download/v0.2.1/treegen_windows_arm64.zip",
+      "hash": "4118ea30223764747bed4887109b23279bdb24fbc723347742de17872aec0fb6"
     }
   },
   "bin": "treegen.exe"
