@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "description": "Small tools for the terminal",
+  "homepage": "https://github.com/callmegautam/axo",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/callmegautam/axo/releases/download/v1.0.0/axo_windows_amd64.zip",
+      "hash": "34d90a15ced4683652d07301013d52b0fc499b3a40b2f26ae7ae17859723d3bd"
+    },
+    "arm64": {
+      "url": "https://github.com/callmegautam/axo/releases/download/v1.0.0/axo_windows_arm64.zip",
+      "hash": "3e444c8939c97b0a10cf356932a38146f0c9ee4e831b6a4ca0916ba2d03057ff"
+    }
+  },
+  "bin": "axo.exe"
+}
